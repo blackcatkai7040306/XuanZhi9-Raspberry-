@@ -1,0 +1,121 @@
+
+
+----- pid 1440 at 2026-04-28 03:04:18 -----
+Cmd line: /system/bin/surfaceflinger
+ABI: 'x86_64'
+
+"surfaceflinger" sysTid=1440
+  #00 pc 000000000007ccfa  /system/lib64/libc.so (__epoll_pwait+10)
+  #01 pc 0000000000013821  /system/lib64/libutils.so (android::Looper::pollInner(int)+145)
+  #02 pc 00000000000136e9  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+41)
+  #03 pc 000000000009e809  /system/lib64/libsurfaceflinger.so (android::impl::MessageQueue::waitMessage()+89)
+  #04 pc 00000000000add1b  /system/lib64/libsurfaceflinger.so (android::SurfaceFlinger::run()+27)
+  #05 pc 000000000000314f  /system/bin/surfaceflinger (main+975)
+  #06 pc 00000000000bd9ec  /system/lib64/libc.so (__libc_init+92)
+
+"Binder:1440_1" sysTid=1523
+  #00 pc 000000000007ce37  /system/lib64/libc.so (__ioctl+7)
+  #01 pc 00000000000322ca  /system/lib64/libc.so (ioctl+170)
+  #02 pc 000000000005a40e  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+254)
+  #03 pc 000000000005a5e0  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+  #04 pc 000000000005ad61  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+49)
+  #05 pc 000000000007f857  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+  #06 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #07 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #08 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"Binder:1440_2" sysTid=1524
+  #00 pc 000000000007ce37  /system/lib64/libc.so (__ioctl+7)
+  #01 pc 00000000000322ca  /system/lib64/libc.so (ioctl+170)
+  #02 pc 000000000005a40e  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+254)
+  #03 pc 000000000005a5e0  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+  #04 pc 000000000005ad61  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+49)
+  #05 pc 000000000007f857  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+  #06 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #07 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #08 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"DispSync" sysTid=1526
+  #00 pc 0000000000026bd8  /system/lib64/libc.so (syscall+24)
+  #01 pc 000000000002afe7  /system/lib64/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+119)
+  #02 pc 000000000009019d  /system/lib64/libc.so (pthread_cond_wait+45)
+  #03 pc 0000000000089ce0  /system/lib64/libsurfaceflinger.so (android::DispSyncThread::threadLoop()+464)
+  #04 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #05 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #06 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"appEventThread" sysTid=1527
+  #00 pc 0000000000026bd8  /system/lib64/libc.so (syscall+24)
+  #01 pc 000000000002afe7  /system/lib64/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+119)
+  #02 pc 000000000009019d  /system/lib64/libc.so (pthread_cond_wait+45)
+  #03 pc 000000000006938e  /system/lib64/libc++.so (std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&)+14)
+  #04 pc 000000000008bf8c  /system/lib64/libsurfaceflinger.so (android::impl::EventThread::threadMain()+860)
+  #05 pc 000000000008d8e6  /system/lib64/libsurfaceflinger.so (_ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEMN7android4impl11EventThreadEFvvEPS9_EEEEEPvSE_+54)
+  #06 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #07 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"sfEventThread" sysTid=1528
+  #00 pc 0000000000026bd8  /system/lib64/libc.so (syscall+24)
+  #01 pc 000000000002afe7  /system/lib64/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+119)
+  #02 pc 000000000009019d  /system/lib64/libc.so (pthread_cond_wait+45)
+  #03 pc 000000000006938e  /system/lib64/libc++.so (std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&)+14)
+  #04 pc 000000000008bf8c  /system/lib64/libsurfaceflinger.so (android::impl::EventThread::threadMain()+860)
+  #05 pc 000000000008d8e6  /system/lib64/libsurfaceflinger.so (_ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEMN7android4impl11EventThreadEFvvEPS9_EEEEEPvSE_+54)
+  #06 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #07 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"HwBinder:1440_1" sysTid=1557
+  #00 pc 000000000007ce37  /system/lib64/libc.so (__ioctl+7)
+  #01 pc 00000000000322ca  /system/lib64/libc.so (ioctl+170)
+  #02 pc 000000000001df1e  /system/lib64/libhwbinder.so (android::hardware::IPCThreadState::talkWithDriver(bool)+206)
+  #03 pc 000000000001468f  /system/lib64/libhwbinder.so (android::hardware::IPCThreadState::getAndExecuteCommand()+15)
+  #04 pc 0000000000015607  /system/lib64/libhwbinder.so (android::hardware::IPCThreadState::joinThreadPool(bool)+295)
+  #05 pc 000000000001cf77  /system/lib64/libhwbinder.so (android::hardware::PoolThread::threadLoop()+23)
+  #06 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #07 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #08 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"surfaceflinger" sysTid=1560
+  #00 pc 0000000000026bd8  /system/lib64/libc.so (syscall+24)
+  #01 pc 000000000002afe7  /system/lib64/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+119)
+  #02 pc 000000000009019d  /system/lib64/libc.so (pthread_cond_wait+45)
+  #03 pc 000000000006938e  /system/lib64/libc++.so (std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&)+14)
+  #04 pc 000000000008b61a  /system/lib64/libsurfaceflinger.so (android::impl::EventControlThread::threadMain()+106)
+  #05 pc 000000000008b7b6  /system/lib64/libsurfaceflinger.so (_ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEMN7android4impl18EventControlThreadEFvvEPS9_EEEEEPvSE_+54)
+  #06 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #07 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"Binder:1440_3" sysTid=1821
+  #00 pc 000000000007ce37  /system/lib64/libc.so (__ioctl+7)
+  #01 pc 00000000000322ca  /system/lib64/libc.so (ioctl+170)
+  #02 pc 000000000005a40e  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+254)
+  #03 pc 000000000005a5e0  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+  #04 pc 000000000005ad61  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+49)
+  #05 pc 000000000007f857  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+  #06 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #07 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #08 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"Binder:1440_4" sysTid=1822
+  #00 pc 000000000007ce37  /system/lib64/libc.so (__ioctl+7)
+  #01 pc 00000000000322ca  /system/lib64/libc.so (ioctl+170)
+  #02 pc 000000000005a40e  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+254)
+  #03 pc 000000000005a5e0  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+  #04 pc 000000000005ad61  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+49)
+  #05 pc 000000000007f857  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+  #06 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #07 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #08 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+"Binder:1440_5" sysTid=2148
+  #00 pc 000000000007ce37  /system/lib64/libc.so (__ioctl+7)
+  #01 pc 00000000000322ca  /system/lib64/libc.so (ioctl+170)
+  #02 pc 000000000005a40e  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+254)
+  #03 pc 000000000005a5e0  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+  #04 pc 000000000005ad61  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+49)
+  #05 pc 000000000007f857  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+  #06 pc 000000000000f47a  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+298)
+  #07 pc 0000000000090acb  /system/lib64/libc.so (__pthread_start(void*)+27)
+  #08 pc 000000000002c14d  /system/lib64/libc.so (__start_thread+61)
+
+----- end 1440 -----

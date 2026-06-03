@@ -1,0 +1,150 @@
+
+
+----- pid 1438 at 2026-04-28 03:04:19 -----
+Cmd line: /system/bin/audioserver
+ABI: 'x86'
+
+"audioserver" sysTid=1438
+  #00 pc 00000c07  [vdso:f7359000] (__kernel_vsyscall+7)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 00044467  /system/lib/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+375)
+  #04 pc 0004466a  /system/lib/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+42)
+  #05 pc 00044f18  /system/lib/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+72)
+  #06 pc 00002f65  /system/bin/audioserver (main+949)
+  #07 pc 000c8844  /system/lib/libc.so (__libc_init+100)
+
+"HwBinder:1438_1" sysTid=1542
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 0001c596  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::talkWithDriver(bool)+294)
+  #04 pc 00010da5  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::getAndExecuteCommand()+37)
+  #05 pc 00011b68  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::joinThreadPool(bool)+296)
+  #06 pc 0001b209  /system/lib/libhwbinder.so (android::hardware::PoolThread::threadLoop()+41)
+  #07 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #08 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #09 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #10 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"HwBinder:1438_2" sysTid=1545
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 0001c596  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::talkWithDriver(bool)+294)
+  #04 pc 00010da5  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::getAndExecuteCommand()+37)
+  #05 pc 00011b68  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::joinThreadPool(bool)+296)
+  #06 pc 0001b209  /system/lib/libhwbinder.so (android::hardware::PoolThread::threadLoop()+41)
+  #07 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #08 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #09 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #10 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"ApmTone" sysTid=1547
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0001faf8  /system/lib/libc.so (syscall+40)
+  #02 pc 00033965  /system/lib/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+117)
+  #03 pc 0009a12e  /system/lib/libc.so (pthread_cond_wait+62)
+  #04 pc 0000b27b  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::AudioCommandThread::threadLoop()+2699)
+  #05 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #06 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #07 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #08 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"ApmAudio" sysTid=1548
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0001faf8  /system/lib/libc.so (syscall+40)
+  #02 pc 00033965  /system/lib/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+117)
+  #03 pc 0009a12e  /system/lib/libc.so (pthread_cond_wait+62)
+  #04 pc 0000b27b  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::AudioCommandThread::threadLoop()+2699)
+  #05 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #06 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #07 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #08 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"ApmOutput" sysTid=1549
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0001faf8  /system/lib/libc.so (syscall+40)
+  #02 pc 00033965  /system/lib/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+117)
+  #03 pc 0009a12e  /system/lib/libc.so (pthread_cond_wait+62)
+  #04 pc 0000b27b  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::AudioCommandThread::threadLoop()+2699)
+  #05 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #06 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #07 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #08 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"Binder:1438_1" sysTid=1550
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 00044467  /system/lib/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+375)
+  #04 pc 0004466a  /system/lib/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+42)
+  #05 pc 00044f18  /system/lib/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+72)
+  #06 pc 0006e099  /system/lib/libbinder.so (android::PoolThread::threadLoop()+41)
+  #07 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #08 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #09 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #10 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"Binder:1438_2" sysTid=1551
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 00044467  /system/lib/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+375)
+  #04 pc 0004466a  /system/lib/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+42)
+  #05 pc 00044f18  /system/lib/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+72)
+  #06 pc 0006e099  /system/lib/libbinder.so (android::PoolThread::threadLoop()+41)
+  #07 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #08 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #09 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #10 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"AudioOut_D" sysTid=1552
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0001faf8  /system/lib/libc.so (syscall+40)
+  #02 pc 00033965  /system/lib/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+117)
+  #03 pc 0009a12e  /system/lib/libc.so (pthread_cond_wait+62)
+  #04 pc 00029cc0  /system/lib/libaudioflinger.so (android::AudioFlinger::PlaybackThread::threadLoop()+4272)
+  #05 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #06 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #07 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #08 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"TimeCheckThread" sysTid=1687
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0001faf8  /system/lib/libc.so (syscall+40)
+  #02 pc 00033965  /system/lib/libc.so (__futex_wait_ex(void volatile*, bool, int, bool, timespec const*)+117)
+  #03 pc 0009a1d3  /system/lib/libc.so (pthread_cond_timedwait+115)
+  #04 pc 00010470  /system/lib/libmedia_helper.so (android::TimeCheck::TimeCheckThread::threadLoop()+320)
+  #05 pc 0000e30e  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+206)
+  #06 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #07 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #08 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"Binder:1438_3" sysTid=1688
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 00044467  /system/lib/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+375)
+  #04 pc 0004466a  /system/lib/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+42)
+  #05 pc 00044f18  /system/lib/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+72)
+  #06 pc 0006e099  /system/lib/libbinder.so (android::PoolThread::threadLoop()+41)
+  #07 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #08 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #09 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #10 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+"HwBinder:1438_3" sysTid=3188
+  #00 pc 00000c09  [vdso:f7359000] (__kernel_vsyscall+9)
+  #01 pc 0008359c  /system/lib/libc.so (__ioctl+28)
+  #02 pc 0003b0ee  /system/lib/libc.so (ioctl+46)
+  #03 pc 0001c596  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::talkWithDriver(bool)+294)
+  #04 pc 00010da5  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::getAndExecuteCommand()+37)
+  #05 pc 00011b68  /system/lib/libhwbinder.so (android::hardware::IPCThreadState::joinThreadPool(bool)+296)
+  #06 pc 0001b209  /system/lib/libhwbinder.so (android::hardware::PoolThread::threadLoop()+41)
+  #07 pc 0000e376  /system/lib/libutils.so (android::Thread::_threadLoop(void*)+310)
+  #08 pc 0000dd06  /system/lib/libutils.so (thread_data_t::trampoline(thread_data_t const*)+246)
+  #09 pc 0009ad55  /system/lib/libc.so (__pthread_start(void*)+53)
+  #10 pc 00034c8b  /system/lib/libc.so (__start_thread+75)
+
+----- end 1438 -----
